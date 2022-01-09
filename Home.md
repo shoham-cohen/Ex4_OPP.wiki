@@ -3,6 +3,7 @@ Welcome to the Ex4_OPP wiki!
 
 This wiki contains 2 things:
 Gif that shows how to run the progrmam
+
 Our results
 
  HOW TO RUN
@@ -12,6 +13,7 @@ Our results
 
 OUR RESULTS
 the results are sorted according to the number
+
 <img width="160" alt="res" src="https://user-images.githubusercontent.com/93212774/148694740-a838f9bd-bb1a-4afb-83c7-ce79b2f98494.png">
  
  
